@@ -1,0 +1,7 @@
+module encoder4_2(D,A,B);
+  input [0:3]D;
+  output A,B;
+  assign A=D[2]+D[3];
+  assign B=D[1]+D[3];
+endmodule
+    
