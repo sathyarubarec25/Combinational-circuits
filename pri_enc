@@ -1,0 +1,7 @@
+module pri_enc(D,A,B,V);
+  input [0:3]D;
+  output A,B,V;
+  assign A=D[2]+D[3];
+  assign B=(D[1]&~D[2])+D[3];
+  assign V=D[0]+D[1]+D[2]+D[3];
+endmodule
